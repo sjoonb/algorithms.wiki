@@ -1,4 +1,4 @@
-### if wrong but logic is right, then check ..
+### If wrong but logic is right, then check ..
 
 - reference type
 
