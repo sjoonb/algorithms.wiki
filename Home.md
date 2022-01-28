@@ -1,3 +1,4 @@
+## dp
 ### If wrong but logic is right, then check ..
 
 - reference type
@@ -11,3 +12,9 @@ tip: convert int type to long long type
 - misreading
 
 especially in the range
+
+### If tricky,
+
+- try start index with 1
+
+- think about initial state and final state more carefully
