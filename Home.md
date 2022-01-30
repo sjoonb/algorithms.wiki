@@ -1,3 +1,7 @@
+## timeout
+
+- try to use ios::sync_with_stdio(false), cin.tie(nullptr) and "\n" instead of endl
+
 ## dp
 ### If wrong but logic is right, then check ..
 
