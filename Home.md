@@ -1,7 +1,11 @@
 ## timeout
 
-- try to use ios::sync_with_stdio(false), cin.tie(nullptr) and "\n" instead of endl
-
+try to use..
+```
+ios::sync_with_stdio(false)
+cin.tie(nullptr
+cout << ret << "\n"
+```
 ## dp
 ### If wrong but logic is right, then check ..
 
