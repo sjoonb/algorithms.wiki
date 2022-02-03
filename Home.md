@@ -9,15 +9,15 @@ cout << ret << "\n"
 ## dp
 ### If wrong but logic is right, then check ..
 
-- reference type
+#### reference type
 
 `int ret = dp[][]` => `int &ret = dp[][]` 
 
-- overflow
+#### overflow
 
 tip: convert int type to long long type
 
-- misreading
+#### misreading
 
 especially in the range
 
@@ -30,7 +30,7 @@ especially in the range
 ## math
 ### number conversion
 
-- N to 10
+#### N to 10
 
 ex) N = 7
 ```
@@ -38,7 +38,7 @@ ex) N = 7
 = 147 + 35 + 2 + 6/7 = 184.857(10)
 ```
 
-- 10 to N
+#### 10 to N
 
 ex) N = 2
 ```
@@ -48,12 +48,11 @@ ex) N = 2
 4/2 --- 몫 : 2, 나머지 : 0
 2/2 --- 몫 : 1, 나머지 : 0
 1/2 --- 몫 : 0, 나머지 : 1    (나머지의 역순을 나열)
-================
 ```
 
-- 2 to 2^n
-- 2^n to 2
-- except
+#### 2 to 2^n
+#### 2^n to 2
+#### except
 
 Can't convert directly. Have to pass through the decimal number. 
 
