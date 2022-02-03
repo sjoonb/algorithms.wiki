@@ -51,7 +51,23 @@ ex) N = 2
 ```
 
 #### 2 to 2^n
+
+Break it into (n) bits and convert it, and then concatenate.
+
+ex) n = 3
+```
+111101(2) => 111(2), 101(2) => 7, 5 => 75(8)
+```
+
 #### 2^n to 2
+
+Convert each bit into (n) bits, and then concatenate.
+
+ex) n = 4
+```
+AF(16) => A(16), F(16) => 1010(2), 1111(2) => 10101111(2)
+```
+
 #### except
 
 Can't convert directly. Have to pass through the decimal number. 
