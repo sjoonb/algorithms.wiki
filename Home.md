@@ -26,3 +26,37 @@ especially in the range
 - try start index with 1
 
 - think about initial state and final state more carefully
+
+## math
+### number conversion
+
+- N to 10
+
+ex) N = 7
+```
+352.6(7) = 3*7^2 + 5*7^1 + 2*7^0 + 6*7^-1
+= 147 + 35 + 2 + 6/7 = 184.857(10)
+```
+
+- 10 to N
+
+ex) N = 2
+```
+37/2 --- 몫 : 18, 나머지 : 1
+18/2 --- 몫 : 9, 나머지 : 0
+9/2 --- 몫 : 4, 나머지 : 1
+4/2 --- 몫 : 2, 나머지 : 0
+2/2 --- 몫 : 1, 나머지 : 0
+1/2 --- 몫 : 0, 나머지 : 1    (나머지의 역순을 나열)
+================
+```
+
+- 2 to 2^n
+- 2^n to 2
+- except
+
+Can't convert directly. Have to pass through the decimal number. 
+
+ex) 2 -> 10 -> 7. 
+
+[reference](https://freezboi.tistory.com/31)
